@@ -1,0 +1,41 @@
+product_id,category,sub_category,product_name,unit_price_lo,unit_price_hi,base_margin
+PRD-0001,Furniture,Chairs,HON 5400 Series Task Chair,150,600,0.08
+PRD-0002,Furniture,Chairs,Staples Hyken Technical Mesh Chair,200,800,0.09
+PRD-0003,Furniture,Chairs,Global Troy High-Back Leather Chair,250,900,0.07
+PRD-0004,Furniture,Tables,Bretford CR4500 Series Rectangular Conf Table,500,2000,0.06
+PRD-0005,Furniture,Tables,Bevis Steel Folding Table,80,300,0.07
+PRD-0006,Furniture,Tables,Chromcraft Rectangular Conference Tables,400,1800,0.05
+PRD-0007,Furniture,Bookcases,Bush Westfield Collection Bookcase,80,350,0.1
+PRD-0008,Furniture,Bookcases,Sauder Classic Bookcase,60,200,0.11
+PRD-0009,Furniture,Furnishings,Eldon Expressions Desk Accessories,10,50,0.2
+PRD-0010,Furniture,Furnishings,Advantus Panel Wall File,15,70,0.18
+PRD-0011,Office Supplies,Paper,Hammermill Copy Plus Paper,20,80,0.14
+PRD-0012,Office Supplies,Paper,Avery Recycled Notepad,5,25,0.16
+PRD-0013,Office Supplies,Binders,Cardinal HON Binder,8,40,0.13
+PRD-0014,Office Supplies,Binders,Avery Durable Binder,6,30,0.14
+PRD-0015,Office Supplies,Binders,Fellowes Hanging Box Bottom Binder,10,50,0.13
+PRD-0016,Office Supplies,Labels,Avery Address Labels Sheet,5,20,0.22
+PRD-0017,Office Supplies,Labels,Mead Address Labels,4,18,0.21
+PRD-0018,Office Supplies,Envelopes,Staples Kraft Envelopes,5,25,0.19
+PRD-0019,Office Supplies,Art,Zebra Sarasa Pens,3,15,0.25
+PRD-0020,Office Supplies,Art,BIC Brite Liner Highlighters,2,10,0.27
+PRD-0021,Office Supplies,Art,Sanford Uni-Ball Roller Pens,4,18,0.24
+PRD-0022,Office Supplies,Fasteners,Advantus Rubber Bands,2,8,0.3
+PRD-0023,Office Supplies,Storage,Fellowes Storage Bags,8,35,0.18
+PRD-0024,Office Supplies,Storage,Iris Large Binder Bin,10,50,0.16
+PRD-0025,Office Supplies,Supplies,Memorex 4GB USB Drive,8,30,0.17
+PRD-0026,Office Supplies,Appliances,Hoover Portapower Vacuum,60,200,0.12
+PRD-0027,Office Supplies,Appliances,Deli Electric Pencil Sharpener,15,60,0.13
+PRD-0028,Technology,Phones,Cisco Unified IP Phone 7965G,100,500,0.18
+PRD-0029,Technology,Phones,Samsung Galaxy S8,300,900,0.17
+PRD-0030,Technology,Phones,Motorola Moto G6,150,600,0.16
+PRD-0031,Technology,Accessories,Belkin USB Cable 3-Pack,8,35,0.22
+PRD-0032,Technology,Accessories,Logitech Wireless Combo,25,100,0.2
+PRD-0033,Technology,Accessories,Targus Laptop Backpack,40,150,0.18
+PRD-0034,Technology,Accessories,Kensington Security Lock,15,60,0.21
+PRD-0035,Technology,Copiers,Hewlett Packard LaserJet 1200,200,800,0.16
+PRD-0036,Technology,Copiers,Canon imageCLASS MF,350,1400,0.15
+PRD-0037,Technology,Machines,Brother Intl DS620 Scanner,80,400,0.14
+PRD-0038,Technology,Computers,Dell Inspiron 15 Laptop,400,1500,0.13
+PRD-0039,Technology,Computers,"Apple MacBook Air 13""",900,1800,0.12
+PRD-0040,Technology,Computers,HP EliteBook 840 Laptop,600,1600,0.13

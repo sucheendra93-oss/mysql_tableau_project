@@ -1,0 +1,501 @@
+customer_id,customer_name,segment,city,state,postal_code,country,region
+CUS-0001,Vikram Wilson,Consumer,New York,NY,28289,United States,East
+CUS-0002,Vikram Sharma,Consumer,Charlotte,NC,65302,United States,East
+CUS-0003,Robert Miller,Consumer,New York,NY,88907,United States,East
+CUS-0004,Michael Nair,Corporate,Richmond,VA,81426,United States,East
+CUS-0005,Joseph Patel,Consumer,Birmingham,AL,10851,United States,South
+CUS-0006,Susan Anderson,Consumer,Phoenix,AZ,38221,United States,West
+CUS-0007,Robert Jackson,Consumer,Chicago,IL,55082,United States,Central
+CUS-0008,Vikram Harris,Corporate,Chicago,IL,59615,United States,Central
+CUS-0009,Barbara Gupta,Corporate,Richmond,VA,57400,United States,East
+CUS-0010,Robert Johnson,Corporate,Phoenix,AZ,47930,United States,West
+CUS-0011,Linda Brown,Consumer,Miami,FL,69429,United States,East
+CUS-0012,Elizabeth Thomas,Consumer,Houston,TX,44993,United States,Central
+CUS-0013,Priya Garcia,Corporate,Richmond,VA,42087,United States,East
+CUS-0014,Richard Wilson,Home Office,Portland,OR,93886,United States,West
+CUS-0015,David Verma,Corporate,Phoenix,AZ,40021,United States,West
+CUS-0016,David Jackson,Consumer,Miami,FL,37653,United States,East
+CUS-0017,Priya Martin,Consumer,Houston,TX,94259,United States,Central
+CUS-0018,William Jones,Consumer,Birmingham,AL,83579,United States,South
+CUS-0019,Charles White,Home Office,Milwaukee,WI,62350,United States,Central
+CUS-0020,John Kumar,Consumer,Houston,TX,16175,United States,Central
+CUS-0021,Priya Garcia,Corporate,Philadelphia,PA,65333,United States,East
+CUS-0022,Richard Reddy,Home Office,Atlanta,GA,79352,United States,East
+CUS-0023,James Singh,Corporate,St. Louis,MO,99353,United States,Central
+CUS-0024,David Brown,Consumer,Milwaukee,WI,30730,United States,Central
+CUS-0025,Vikram Iyer,Consumer,Nashville,TN,75612,United States,South
+CUS-0026,Patricia Gupta,Consumer,Denver,CO,93748,United States,West
+CUS-0027,Elizabeth Verma,Consumer,San Francisco,CA,79514,United States,West
+CUS-0028,David Martin,Consumer,Richmond,VA,57576,United States,East
+CUS-0029,Mary Davis,Home Office,Houston,TX,20322,United States,Central
+CUS-0030,Jessica Williams,Home Office,Charlotte,NC,79822,United States,East
+CUS-0031,Rahul Martin,Home Office,San Francisco,CA,31643,United States,West
+CUS-0032,Karen White,Home Office,St. Louis,MO,80686,United States,Central
+CUS-0033,Barbara Jackson,Home Office,Phoenix,AZ,95180,United States,West
+CUS-0034,Thomas Harris,Consumer,Minneapolis,MN,39451,United States,Central
+CUS-0035,James Patel,Corporate,Columbus,OH,87128,United States,East
+CUS-0036,Robert Nair,Corporate,Los Angeles,CA,40007,United States,West
+CUS-0037,David Williams,Consumer,New York,NY,46500,United States,East
+CUS-0038,Sarah Jones,Corporate,Birmingham,AL,84847,United States,South
+CUS-0039,Jessica White,Consumer,Birmingham,AL,22704,United States,South
+CUS-0040,Susan White,Consumer,Jackson,MS,17100,United States,South
+CUS-0041,Richard Iyer,Consumer,New York,NY,24322,United States,East
+CUS-0042,Michael Sharma,Consumer,San Francisco,CA,65296,United States,West
+CUS-0043,Joseph Davis,Home Office,Seattle,WA,19880,United States,West
+CUS-0044,Patricia Johnson,Corporate,Little Rock,AR,80855,United States,South
+CUS-0045,Divya Davis,Consumer,New York,NY,73653,United States,East
+CUS-0046,Richard Johnson,Consumer,Birmingham,AL,10282,United States,South
+CUS-0047,Joseph Taylor,Consumer,Jackson,MS,82845,United States,South
+CUS-0048,Michael Taylor,Consumer,Birmingham,AL,17665,United States,South
+CUS-0049,David Johnson,Consumer,Charlotte,NC,72493,United States,East
+CUS-0050,Thomas Williams,Home Office,Los Angeles,CA,18981,United States,West
+CUS-0051,Linda Jackson,Consumer,Charlotte,NC,84668,United States,East
+CUS-0052,Karen Johnson,Corporate,Denver,CO,64948,United States,West
+CUS-0053,Michael Singh,Corporate,Detroit,MI,41285,United States,Central
+CUS-0054,John Singh,Corporate,Minneapolis,MN,69929,United States,Central
+CUS-0055,James Harris,Corporate,Chicago,IL,83792,United States,Central
+CUS-0056,Sarah Miller,Consumer,New York,NY,27361,United States,East
+CUS-0057,Linda Thomas,Consumer,Chicago,IL,67433,United States,Central
+CUS-0058,Priya Kumar,Consumer,St. Louis,MO,82692,United States,Central
+CUS-0059,Patricia Jones,Consumer,Milwaukee,WI,24029,United States,Central
+CUS-0060,Barbara Reddy,Consumer,Seattle,WA,54942,United States,West
+CUS-0061,Priya Wilson,Consumer,Phoenix,AZ,42914,United States,West
+CUS-0062,Priya White,Corporate,New York,NY,15778,United States,East
+CUS-0063,Divya Jones,Corporate,Columbus,OH,44335,United States,East
+CUS-0064,Joseph Sharma,Corporate,Phoenix,AZ,83519,United States,West
+CUS-0065,Robert Nair,Home Office,New York,NY,81511,United States,East
+CUS-0066,Elizabeth Patel,Corporate,Miami,FL,66333,United States,East
+CUS-0067,Barbara Thomas,Home Office,Los Angeles,CA,15229,United States,West
+CUS-0068,Rahul Davis,Corporate,Houston,TX,56357,United States,Central
+CUS-0069,Vikram Jones,Home Office,Little Rock,AR,41029,United States,South
+CUS-0070,Susan Smith,Consumer,San Francisco,CA,53540,United States,West
+CUS-0071,Vikram Davis,Consumer,Louisville,KY,24168,United States,South
+CUS-0072,Jessica Davis,Consumer,Nashville,TN,70332,United States,South
+CUS-0073,Linda Davis,Consumer,Detroit,MI,35313,United States,Central
+CUS-0074,William Williams,Home Office,Jackson,MS,46585,United States,South
+CUS-0075,Thomas Jackson,Corporate,Milwaukee,WI,80282,United States,Central
+CUS-0076,Patricia Wilson,Consumer,Chicago,IL,44795,United States,Central
+CUS-0077,Karen White,Consumer,New York,NY,51114,United States,East
+CUS-0078,Thomas Brown,Consumer,Little Rock,AR,85574,United States,South
+CUS-0079,Mary Nair,Consumer,Seattle,WA,78146,United States,West
+CUS-0080,Susan Williams,Home Office,Seattle,WA,53279,United States,West
+CUS-0081,Patricia Iyer,Home Office,Milwaukee,WI,76469,United States,Central
+CUS-0082,Susan Anderson,Consumer,Milwaukee,WI,48752,United States,Central
+CUS-0083,Susan Singh,Home Office,San Francisco,CA,98777,United States,West
+CUS-0084,Charles Taylor,Consumer,Denver,CO,10053,United States,West
+CUS-0085,Michael White,Corporate,Detroit,MI,89516,United States,Central
+CUS-0086,Joseph Harris,Corporate,Minneapolis,MN,77000,United States,Central
+CUS-0087,Jennifer Singh,Consumer,Louisville,KY,77561,United States,South
+CUS-0088,Divya Davis,Corporate,Chicago,IL,39444,United States,Central
+CUS-0089,James Johnson,Consumer,San Francisco,CA,72277,United States,West
+CUS-0090,Susan Gupta,Corporate,Atlanta,GA,60328,United States,East
+CUS-0091,Linda Jones,Corporate,New Orleans,LA,10726,United States,South
+CUS-0092,Susan Davis,Consumer,Miami,FL,77889,United States,East
+CUS-0093,Sarah Davis,Home Office,Nashville,TN,25906,United States,South
+CUS-0094,Joseph Singh,Corporate,Birmingham,AL,83259,United States,South
+CUS-0095,Karen Iyer,Home Office,Minneapolis,MN,65933,United States,Central
+CUS-0096,Vikram Martin,Consumer,Birmingham,AL,42406,United States,South
+CUS-0097,Jessica Gupta,Consumer,St. Louis,MO,67654,United States,Central
+CUS-0098,Barbara Davis,Consumer,Charlotte,NC,51904,United States,East
+CUS-0099,John Davis,Consumer,Philadelphia,PA,30028,United States,East
+CUS-0100,Susan White,Consumer,Los Angeles,CA,71069,United States,West
+CUS-0101,Michael White,Consumer,Nashville,TN,86556,United States,South
+CUS-0102,Divya Patel,Consumer,Miami,FL,10772,United States,East
+CUS-0103,Divya Jackson,Home Office,Detroit,MI,64921,United States,Central
+CUS-0104,Linda Wilson,Consumer,Portland,OR,13804,United States,West
+CUS-0105,Rahul Singh,Corporate,Jackson,MS,31632,United States,South
+CUS-0106,Karen Sharma,Consumer,Birmingham,AL,61645,United States,South
+CUS-0107,Priya White,Consumer,New York,NY,70515,United States,East
+CUS-0108,William Jackson,Consumer,Los Angeles,CA,69598,United States,West
+CUS-0109,Divya Jackson,Consumer,Detroit,MI,65255,United States,Central
+CUS-0110,Jessica Smith,Corporate,Chicago,IL,16826,United States,Central
+CUS-0111,Priya Williams,Corporate,Houston,TX,95426,United States,Central
+CUS-0112,James Davis,Consumer,Miami,FL,12671,United States,East
+CUS-0113,John Martin,Corporate,San Francisco,CA,83920,United States,West
+CUS-0114,Ananya Wilson,Corporate,Portland,OR,31992,United States,West
+CUS-0115,Jennifer Taylor,Consumer,Miami,FL,13365,United States,East
+CUS-0116,Rahul Jackson,Consumer,St. Louis,MO,35995,United States,Central
+CUS-0117,Ananya Gupta,Consumer,Richmond,VA,49529,United States,East
+CUS-0118,Charles Johnson,Consumer,Miami,FL,66148,United States,East
+CUS-0119,Thomas Gupta,Consumer,Chicago,IL,65057,United States,Central
+CUS-0120,Susan Thomas,Corporate,Nashville,TN,70258,United States,South
+CUS-0121,Jennifer Iyer,Corporate,Portland,OR,95256,United States,West
+CUS-0122,Sarah Verma,Consumer,St. Louis,MO,67091,United States,Central
+CUS-0123,Linda Williams,Consumer,Detroit,MI,69087,United States,Central
+CUS-0124,Charles Reddy,Corporate,Portland,OR,54092,United States,West
+CUS-0125,David Garcia,Consumer,Atlanta,GA,56507,United States,East
+CUS-0126,William Reddy,Corporate,Detroit,MI,46211,United States,Central
+CUS-0127,Michael Williams,Consumer,Richmond,VA,63271,United States,East
+CUS-0128,Divya Davis,Corporate,Little Rock,AR,94659,United States,South
+CUS-0129,James Williams,Consumer,New Orleans,LA,63005,United States,South
+CUS-0130,Rahul Patel,Consumer,Seattle,WA,82544,United States,West
+CUS-0131,Vikram Sharma,Consumer,Minneapolis,MN,69473,United States,Central
+CUS-0132,William Davis,Consumer,Detroit,MI,35242,United States,Central
+CUS-0133,Vikram Sharma,Home Office,Chicago,IL,34267,United States,Central
+CUS-0134,Vikram Martin,Consumer,San Francisco,CA,87278,United States,West
+CUS-0135,Michael Taylor,Consumer,Chicago,IL,33519,United States,Central
+CUS-0136,Ananya Sharma,Consumer,Chicago,IL,15965,United States,Central
+CUS-0137,Barbara Nair,Home Office,Richmond,VA,93606,United States,East
+CUS-0138,James Patel,Consumer,Nashville,TN,72746,United States,South
+CUS-0139,Jennifer Johnson,Consumer,Jackson,MS,72616,United States,South
+CUS-0140,Robert Jackson,Consumer,Miami,FL,85631,United States,East
+CUS-0141,John Patel,Home Office,Philadelphia,PA,21164,United States,East
+CUS-0142,Sarah Verma,Consumer,Los Angeles,CA,88135,United States,West
+CUS-0143,Richard Harris,Home Office,Denver,CO,48974,United States,West
+CUS-0144,Charles Reddy,Consumer,Jackson,MS,23006,United States,South
+CUS-0145,Michael Wilson,Corporate,Phoenix,AZ,30585,United States,West
+CUS-0146,Sarah Williams,Consumer,San Francisco,CA,63545,United States,West
+CUS-0147,Karen Martin,Consumer,Louisville,KY,40340,United States,South
+CUS-0148,Barbara Nair,Home Office,Milwaukee,WI,19329,United States,Central
+CUS-0149,Priya Patel,Corporate,Seattle,WA,35928,United States,West
+CUS-0150,Sarah Davis,Corporate,Nashville,TN,44816,United States,South
+CUS-0151,Mary Garcia,Corporate,Los Angeles,CA,87993,United States,West
+CUS-0152,Patricia Harris,Corporate,Minneapolis,MN,62757,United States,Central
+CUS-0153,Sarah Martin,Consumer,St. Louis,MO,88385,United States,Central
+CUS-0154,Vikram Anderson,Corporate,Atlanta,GA,13390,United States,East
+CUS-0155,Rahul Patel,Corporate,Philadelphia,PA,12719,United States,East
+CUS-0156,Mary Verma,Corporate,St. Louis,MO,71669,United States,Central
+CUS-0157,Jennifer Patel,Consumer,Jackson,MS,74451,United States,South
+CUS-0158,Elizabeth White,Consumer,Atlanta,GA,97835,United States,East
+CUS-0159,Jennifer Anderson,Consumer,Miami,FL,74942,United States,East
+CUS-0160,Richard Verma,Corporate,Milwaukee,WI,69614,United States,Central
+CUS-0161,William Anderson,Consumer,Columbus,OH,62976,United States,East
+CUS-0162,Sarah Harris,Consumer,Charlotte,NC,34586,United States,East
+CUS-0163,Divya Martin,Corporate,St. Louis,MO,16764,United States,Central
+CUS-0164,Sarah Jones,Home Office,Seattle,WA,67424,United States,West
+CUS-0165,James Gupta,Corporate,Nashville,TN,41365,United States,South
+CUS-0166,Sarah Smith,Corporate,Seattle,WA,22217,United States,West
+CUS-0167,Joseph Brown,Corporate,Los Angeles,CA,30181,United States,West
+CUS-0168,Barbara Kumar,Corporate,Louisville,KY,64459,United States,South
+CUS-0169,Linda Harris,Corporate,New Orleans,LA,60277,United States,South
+CUS-0170,Thomas Iyer,Home Office,Denver,CO,19150,United States,West
+CUS-0171,David Kumar,Consumer,Minneapolis,MN,10336,United States,Central
+CUS-0172,Barbara Patel,Corporate,Milwaukee,WI,96499,United States,Central
+CUS-0173,Joseph Sharma,Consumer,Birmingham,AL,53573,United States,South
+CUS-0174,David Miller,Home Office,New Orleans,LA,41300,United States,South
+CUS-0175,Divya White,Consumer,Birmingham,AL,71993,United States,South
+CUS-0176,Rahul Gupta,Home Office,New Orleans,LA,74923,United States,South
+CUS-0177,Thomas Patel,Consumer,Philadelphia,PA,23154,United States,East
+CUS-0178,Thomas Harris,Consumer,Nashville,TN,28894,United States,South
+CUS-0179,John Williams,Consumer,Louisville,KY,44737,United States,South
+CUS-0180,Ananya Jackson,Corporate,St. Louis,MO,53065,United States,Central
+CUS-0181,Priya Nair,Home Office,Jackson,MS,73956,United States,South
+CUS-0182,Robert Davis,Corporate,Richmond,VA,47667,United States,East
+CUS-0183,Robert White,Home Office,Phoenix,AZ,93066,United States,West
+CUS-0184,Jennifer Nair,Consumer,Atlanta,GA,13794,United States,East
+CUS-0185,Mary Taylor,Consumer,Columbus,OH,66450,United States,East
+CUS-0186,Thomas White,Corporate,San Francisco,CA,33600,United States,West
+CUS-0187,Robert Reddy,Home Office,San Francisco,CA,91226,United States,West
+CUS-0188,Charles Jones,Consumer,Portland,OR,93611,United States,West
+CUS-0189,William Singh,Consumer,Minneapolis,MN,70981,United States,Central
+CUS-0190,Sarah Garcia,Consumer,Milwaukee,WI,55293,United States,Central
+CUS-0191,Susan Nair,Consumer,Milwaukee,WI,49599,United States,Central
+CUS-0192,Jessica Brown,Consumer,Portland,OR,84963,United States,West
+CUS-0193,Barbara Nair,Consumer,St. Louis,MO,96275,United States,Central
+CUS-0194,James Patel,Home Office,Jackson,MS,16428,United States,South
+CUS-0195,Divya Davis,Corporate,Jackson,MS,56179,United States,South
+CUS-0196,Michael Reddy,Consumer,Phoenix,AZ,96400,United States,West
+CUS-0197,Patricia Gupta,Corporate,Phoenix,AZ,50492,United States,West
+CUS-0198,Charles Thomas,Corporate,Nashville,TN,21813,United States,South
+CUS-0199,Vikram White,Consumer,Detroit,MI,27322,United States,Central
+CUS-0200,Thomas Wilson,Home Office,St. Louis,MO,43681,United States,Central
+CUS-0201,Vikram Anderson,Corporate,Jackson,MS,71385,United States,South
+CUS-0202,Divya Davis,Home Office,Philadelphia,PA,98395,United States,East
+CUS-0203,Elizabeth Williams,Corporate,Little Rock,AR,11824,United States,South
+CUS-0204,Patricia Harris,Consumer,St. Louis,MO,98125,United States,Central
+CUS-0205,Richard Gupta,Home Office,St. Louis,MO,24201,United States,Central
+CUS-0206,James Reddy,Home Office,Portland,OR,83584,United States,West
+CUS-0207,Linda Gupta,Consumer,St. Louis,MO,70852,United States,Central
+CUS-0208,Susan Brown,Consumer,Milwaukee,WI,14877,United States,Central
+CUS-0209,Patricia Brown,Consumer,Minneapolis,MN,80457,United States,Central
+CUS-0210,Joseph Thomas,Corporate,Portland,OR,80804,United States,West
+CUS-0211,Vikram Iyer,Consumer,Little Rock,AR,64379,United States,South
+CUS-0212,Jessica Reddy,Consumer,Miami,FL,46666,United States,East
+CUS-0213,Elizabeth Miller,Consumer,Charlotte,NC,40947,United States,East
+CUS-0214,Rahul Thomas,Corporate,Chicago,IL,94518,United States,Central
+CUS-0215,Richard Wilson,Consumer,Chicago,IL,26011,United States,Central
+CUS-0216,Rahul Miller,Corporate,Nashville,TN,88269,United States,South
+CUS-0217,David Davis,Home Office,New York,NY,84000,United States,East
+CUS-0218,Divya Sharma,Consumer,Los Angeles,CA,38305,United States,West
+CUS-0219,Divya Jones,Corporate,Seattle,WA,88116,United States,West
+CUS-0220,John Jones,Corporate,Columbus,OH,32871,United States,East
+CUS-0221,James Jones,Consumer,Charlotte,NC,41186,United States,East
+CUS-0222,Jennifer Wilson,Consumer,Chicago,IL,65176,United States,Central
+CUS-0223,Robert Martin,Consumer,Charlotte,NC,57453,United States,East
+CUS-0224,Thomas Davis,Home Office,Atlanta,GA,15683,United States,East
+CUS-0225,Priya Smith,Consumer,Minneapolis,MN,72781,United States,Central
+CUS-0226,Rahul Brown,Consumer,New Orleans,LA,68138,United States,South
+CUS-0227,David Reddy,Consumer,New York,NY,26540,United States,East
+CUS-0228,Priya Patel,Corporate,St. Louis,MO,52622,United States,Central
+CUS-0229,Thomas Taylor,Consumer,Little Rock,AR,89354,United States,South
+CUS-0230,Ananya Brown,Home Office,Nashville,TN,95316,United States,South
+CUS-0231,Joseph Davis,Consumer,Portland,OR,69441,United States,West
+CUS-0232,Vikram Brown,Consumer,New Orleans,LA,50963,United States,South
+CUS-0233,John Singh,Home Office,Detroit,MI,18799,United States,Central
+CUS-0234,Robert Williams,Consumer,Miami,FL,58843,United States,East
+CUS-0235,Mary Patel,Home Office,Denver,CO,83620,United States,West
+CUS-0236,Patricia White,Consumer,Milwaukee,WI,97207,United States,Central
+CUS-0237,Mary Taylor,Corporate,Louisville,KY,56090,United States,South
+CUS-0238,Thomas Miller,Consumer,Richmond,VA,73201,United States,East
+CUS-0239,Elizabeth Sharma,Consumer,Los Angeles,CA,46512,United States,West
+CUS-0240,Sarah Verma,Corporate,Portland,OR,90422,United States,West
+CUS-0241,Rahul Nair,Consumer,Richmond,VA,33647,United States,East
+CUS-0242,Divya Taylor,Home Office,Milwaukee,WI,56009,United States,Central
+CUS-0243,John Patel,Corporate,Philadelphia,PA,19120,United States,East
+CUS-0244,Priya Smith,Consumer,Phoenix,AZ,79531,United States,West
+CUS-0245,Susan Harris,Consumer,Portland,OR,58503,United States,West
+CUS-0246,David Verma,Home Office,Milwaukee,WI,88148,United States,Central
+CUS-0247,John Garcia,Corporate,New York,NY,16522,United States,East
+CUS-0248,Joseph Singh,Consumer,Columbus,OH,89570,United States,East
+CUS-0249,William Miller,Corporate,New Orleans,LA,24918,United States,South
+CUS-0250,Patricia Taylor,Corporate,Minneapolis,MN,87743,United States,Central
+CUS-0251,Rahul Taylor,Consumer,Little Rock,AR,61807,United States,South
+CUS-0252,Michael Taylor,Home Office,New York,NY,27987,United States,East
+CUS-0253,David Brown,Consumer,Detroit,MI,66446,United States,Central
+CUS-0254,Richard Sharma,Corporate,San Francisco,CA,75570,United States,West
+CUS-0255,Richard Iyer,Consumer,Chicago,IL,12456,United States,Central
+CUS-0256,David Patel,Consumer,Nashville,TN,63008,United States,South
+CUS-0257,Patricia Jackson,Consumer,Jackson,MS,52568,United States,South
+CUS-0258,Joseph Nair,Home Office,Denver,CO,21551,United States,West
+CUS-0259,Linda White,Corporate,Nashville,TN,78676,United States,South
+CUS-0260,Barbara Iyer,Consumer,Atlanta,GA,53655,United States,East
+CUS-0261,Thomas Gupta,Consumer,Los Angeles,CA,76840,United States,West
+CUS-0262,Elizabeth Iyer,Home Office,Seattle,WA,94599,United States,West
+CUS-0263,Patricia Jones,Consumer,San Francisco,CA,32740,United States,West
+CUS-0264,Robert Garcia,Home Office,Phoenix,AZ,92306,United States,West
+CUS-0265,Divya Patel,Corporate,New Orleans,LA,68838,United States,South
+CUS-0266,David Jones,Consumer,Milwaukee,WI,71462,United States,Central
+CUS-0267,Barbara Wilson,Corporate,Louisville,KY,56129,United States,South
+CUS-0268,Joseph Harris,Consumer,Columbus,OH,58331,United States,East
+CUS-0269,Priya Williams,Corporate,Chicago,IL,76462,United States,Central
+CUS-0270,Charles Sharma,Home Office,New Orleans,LA,15376,United States,South
+CUS-0271,Priya Miller,Consumer,Little Rock,AR,72341,United States,South
+CUS-0272,Joseph Brown,Corporate,Los Angeles,CA,55015,United States,West
+CUS-0273,Priya Garcia,Consumer,Richmond,VA,67377,United States,East
+CUS-0274,Thomas Reddy,Consumer,Little Rock,AR,58870,United States,South
+CUS-0275,Susan Verma,Consumer,Minneapolis,MN,88366,United States,Central
+CUS-0276,Priya Gupta,Consumer,Miami,FL,53213,United States,East
+CUS-0277,Rahul Jackson,Consumer,Richmond,VA,96057,United States,East
+CUS-0278,Robert Patel,Corporate,Seattle,WA,55851,United States,West
+CUS-0279,Ananya Singh,Consumer,Milwaukee,WI,87993,United States,Central
+CUS-0280,Sarah Jackson,Corporate,Columbus,OH,53054,United States,East
+CUS-0281,Ananya Iyer,Home Office,Phoenix,AZ,78995,United States,West
+CUS-0282,Rahul White,Consumer,Charlotte,NC,12389,United States,East
+CUS-0283,Jennifer Miller,Consumer,Detroit,MI,73736,United States,Central
+CUS-0284,John Jones,Consumer,San Francisco,CA,23256,United States,West
+CUS-0285,David Verma,Corporate,Charlotte,NC,88282,United States,East
+CUS-0286,Jennifer Garcia,Home Office,Birmingham,AL,91885,United States,South
+CUS-0287,Joseph Johnson,Consumer,Phoenix,AZ,98652,United States,West
+CUS-0288,Karen Taylor,Corporate,Portland,OR,68841,United States,West
+CUS-0289,Linda Taylor,Home Office,Denver,CO,71474,United States,West
+CUS-0290,Rahul Patel,Home Office,Seattle,WA,70513,United States,West
+CUS-0291,Thomas Kumar,Consumer,Minneapolis,MN,31241,United States,Central
+CUS-0292,John Wilson,Consumer,Denver,CO,72991,United States,West
+CUS-0293,Patricia Nair,Home Office,St. Louis,MO,26341,United States,Central
+CUS-0294,Divya Garcia,Consumer,Chicago,IL,77286,United States,Central
+CUS-0295,Robert Davis,Corporate,Portland,OR,55820,United States,West
+CUS-0296,Mary Jackson,Consumer,Atlanta,GA,40903,United States,East
+CUS-0297,Elizabeth Davis,Consumer,Nashville,TN,22987,United States,South
+CUS-0298,John Johnson,Consumer,Houston,TX,71925,United States,Central
+CUS-0299,Jessica Harris,Corporate,Phoenix,AZ,20384,United States,West
+CUS-0300,Michael Jones,Corporate,Columbus,OH,89807,United States,East
+CUS-0301,Divya Taylor,Consumer,Nashville,TN,25970,United States,South
+CUS-0302,Susan Gupta,Corporate,Philadelphia,PA,69914,United States,East
+CUS-0303,Jessica Reddy,Corporate,New York,NY,92831,United States,East
+CUS-0304,John Taylor,Consumer,Phoenix,AZ,90584,United States,West
+CUS-0305,Charles White,Consumer,Houston,TX,97584,United States,Central
+CUS-0306,Elizabeth Williams,Home Office,Richmond,VA,81313,United States,East
+CUS-0307,Jessica Johnson,Corporate,Atlanta,GA,58929,United States,East
+CUS-0308,James Thomas,Corporate,Milwaukee,WI,55193,United States,Central
+CUS-0309,Rahul Gupta,Consumer,Phoenix,AZ,86271,United States,West
+CUS-0310,Mary Thomas,Corporate,Houston,TX,94252,United States,Central
+CUS-0311,Joseph Nair,Consumer,Phoenix,AZ,33891,United States,West
+CUS-0312,Ananya Verma,Home Office,Los Angeles,CA,14847,United States,West
+CUS-0313,Mary Miller,Home Office,Houston,TX,51365,United States,Central
+CUS-0314,Richard Sharma,Consumer,St. Louis,MO,14799,United States,Central
+CUS-0315,Elizabeth Verma,Consumer,Seattle,WA,95948,United States,West
+CUS-0316,Patricia Thomas,Consumer,Detroit,MI,62431,United States,Central
+CUS-0317,David Garcia,Consumer,New Orleans,LA,75211,United States,South
+CUS-0318,William Williams,Corporate,St. Louis,MO,20345,United States,Central
+CUS-0319,Jennifer Sharma,Consumer,Little Rock,AR,23447,United States,South
+CUS-0320,Rahul Taylor,Consumer,Columbus,OH,88986,United States,East
+CUS-0321,Ananya Harris,Consumer,Birmingham,AL,15551,United States,South
+CUS-0322,Susan Wilson,Corporate,St. Louis,MO,17518,United States,Central
+CUS-0323,Priya Jackson,Consumer,Charlotte,NC,99051,United States,East
+CUS-0324,John Reddy,Corporate,Los Angeles,CA,67432,United States,West
+CUS-0325,Robert Davis,Corporate,Philadelphia,PA,58015,United States,East
+CUS-0326,Charles Johnson,Corporate,Minneapolis,MN,99006,United States,Central
+CUS-0327,Elizabeth Harris,Corporate,Jackson,MS,85225,United States,South
+CUS-0328,Elizabeth Jackson,Consumer,Denver,CO,46528,United States,West
+CUS-0329,James Iyer,Consumer,Los Angeles,CA,77861,United States,West
+CUS-0330,Patricia Wilson,Corporate,Little Rock,AR,68493,United States,South
+CUS-0331,Barbara Nair,Home Office,Denver,CO,74382,United States,West
+CUS-0332,John Williams,Consumer,Los Angeles,CA,68341,United States,West
+CUS-0333,Rahul Anderson,Corporate,Miami,FL,18511,United States,East
+CUS-0334,Jennifer Nair,Corporate,Detroit,MI,93584,United States,Central
+CUS-0335,Thomas Davis,Consumer,Seattle,WA,36342,United States,West
+CUS-0336,Jessica Smith,Consumer,San Francisco,CA,85009,United States,West
+CUS-0337,Sarah Jones,Corporate,Minneapolis,MN,21300,United States,Central
+CUS-0338,Richard Nair,Corporate,Columbus,OH,78903,United States,East
+CUS-0339,Charles Williams,Consumer,New Orleans,LA,51553,United States,South
+CUS-0340,Joseph Singh,Consumer,Atlanta,GA,26821,United States,East
+CUS-0341,Susan Kumar,Home Office,San Francisco,CA,17263,United States,West
+CUS-0342,John Taylor,Consumer,Richmond,VA,52291,United States,East
+CUS-0343,Thomas Taylor,Home Office,Seattle,WA,42847,United States,West
+CUS-0344,Sarah Wilson,Consumer,Phoenix,AZ,49691,United States,West
+CUS-0345,Priya Garcia,Corporate,Richmond,VA,86106,United States,East
+CUS-0346,Rahul Reddy,Corporate,San Francisco,CA,89316,United States,West
+CUS-0347,Mary Smith,Consumer,St. Louis,MO,94076,United States,Central
+CUS-0348,Michael Verma,Corporate,Milwaukee,WI,91016,United States,Central
+CUS-0349,Priya Sharma,Consumer,Atlanta,GA,49596,United States,East
+CUS-0350,Rahul Jackson,Consumer,Birmingham,AL,19564,United States,South
+CUS-0351,Joseph White,Consumer,Philadelphia,PA,36741,United States,East
+CUS-0352,John Anderson,Home Office,St. Louis,MO,51853,United States,Central
+CUS-0353,John Verma,Consumer,Minneapolis,MN,83616,United States,Central
+CUS-0354,Linda Harris,Consumer,Columbus,OH,68929,United States,East
+CUS-0355,Patricia Johnson,Consumer,San Francisco,CA,60351,United States,West
+CUS-0356,Jennifer Anderson,Home Office,Birmingham,AL,50988,United States,South
+CUS-0357,Jessica Kumar,Consumer,San Francisco,CA,50441,United States,West
+CUS-0358,Robert Jackson,Consumer,Nashville,TN,41552,United States,South
+CUS-0359,Elizabeth Johnson,Consumer,Denver,CO,74866,United States,West
+CUS-0360,Sarah Smith,Home Office,Jackson,MS,66482,United States,South
+CUS-0361,Vikram Thomas,Corporate,Seattle,WA,57964,United States,West
+CUS-0362,Mary Patel,Corporate,Atlanta,GA,57516,United States,East
+CUS-0363,Richard Kumar,Consumer,Chicago,IL,82070,United States,Central
+CUS-0364,Rahul Reddy,Consumer,St. Louis,MO,22672,United States,Central
+CUS-0365,David Sharma,Home Office,Jackson,MS,28909,United States,South
+CUS-0366,Thomas Jackson,Consumer,Denver,CO,15938,United States,West
+CUS-0367,Ananya Anderson,Corporate,Philadelphia,PA,78069,United States,East
+CUS-0368,Karen Kumar,Consumer,Birmingham,AL,90356,United States,South
+CUS-0369,Richard Reddy,Corporate,Houston,TX,49221,United States,Central
+CUS-0370,Thomas Sharma,Consumer,St. Louis,MO,83783,United States,Central
+CUS-0371,James Thomas,Consumer,Minneapolis,MN,24366,United States,Central
+CUS-0372,Barbara Iyer,Home Office,Little Rock,AR,92478,United States,South
+CUS-0373,Jessica Wilson,Home Office,Richmond,VA,85821,United States,East
+CUS-0374,Mary Patel,Consumer,Phoenix,AZ,78712,United States,West
+CUS-0375,Rahul Davis,Consumer,Birmingham,AL,24404,United States,South
+CUS-0376,Joseph Anderson,Consumer,Los Angeles,CA,64127,United States,West
+CUS-0377,Thomas Verma,Corporate,Portland,OR,71814,United States,West
+CUS-0378,John Kumar,Consumer,Charlotte,NC,52604,United States,East
+CUS-0379,Richard Anderson,Home Office,Little Rock,AR,70249,United States,South
+CUS-0380,Elizabeth Singh,Corporate,St. Louis,MO,99226,United States,Central
+CUS-0381,Jessica Miller,Home Office,St. Louis,MO,46569,United States,Central
+CUS-0382,Barbara Verma,Consumer,Houston,TX,37168,United States,Central
+CUS-0383,Jessica Thomas,Corporate,Jackson,MS,45842,United States,South
+CUS-0384,Charles Singh,Corporate,Chicago,IL,61712,United States,Central
+CUS-0385,Barbara Johnson,Consumer,Houston,TX,20358,United States,Central
+CUS-0386,Priya Wilson,Corporate,Minneapolis,MN,38047,United States,Central
+CUS-0387,William Sharma,Corporate,Denver,CO,27992,United States,West
+CUS-0388,Vikram Patel,Consumer,Richmond,VA,16653,United States,East
+CUS-0389,Linda Johnson,Consumer,Phoenix,AZ,53292,United States,West
+CUS-0390,Rahul Verma,Consumer,Nashville,TN,82135,United States,South
+CUS-0391,Priya Martin,Consumer,Portland,OR,36143,United States,West
+CUS-0392,Barbara Gupta,Consumer,Detroit,MI,21725,United States,Central
+CUS-0393,Vikram Iyer,Home Office,Denver,CO,14888,United States,West
+CUS-0394,Jennifer Johnson,Home Office,Portland,OR,62034,United States,West
+CUS-0395,Vikram Taylor,Home Office,Birmingham,AL,11214,United States,South
+CUS-0396,Karen Brown,Home Office,St. Louis,MO,53914,United States,Central
+CUS-0397,Priya Sharma,Corporate,Minneapolis,MN,27589,United States,Central
+CUS-0398,Michael Brown,Consumer,Jackson,MS,70150,United States,South
+CUS-0399,Jennifer Smith,Corporate,Milwaukee,WI,48669,United States,Central
+CUS-0400,Karen Gupta,Home Office,San Francisco,CA,66059,United States,West
+CUS-0401,Richard Singh,Consumer,Chicago,IL,28430,United States,Central
+CUS-0402,Linda Smith,Consumer,Jackson,MS,40870,United States,South
+CUS-0403,David Taylor,Corporate,Jackson,MS,85088,United States,South
+CUS-0404,Priya Thomas,Corporate,Columbus,OH,18142,United States,East
+CUS-0405,Barbara Garcia,Consumer,Atlanta,GA,75866,United States,East
+CUS-0406,Patricia Gupta,Home Office,Milwaukee,WI,48671,United States,Central
+CUS-0407,Linda Davis,Home Office,St. Louis,MO,72676,United States,Central
+CUS-0408,Vikram Reddy,Consumer,Portland,OR,81989,United States,West
+CUS-0409,Rahul Miller,Corporate,Little Rock,AR,99173,United States,South
+CUS-0410,Joseph Kumar,Corporate,Richmond,VA,20237,United States,East
+CUS-0411,Sarah Kumar,Consumer,New York,NY,80341,United States,East
+CUS-0412,David Kumar,Consumer,San Francisco,CA,99167,United States,West
+CUS-0413,Charles Martin,Consumer,Phoenix,AZ,76895,United States,West
+CUS-0414,Joseph Jones,Consumer,Nashville,TN,69873,United States,South
+CUS-0415,Joseph Singh,Corporate,Richmond,VA,12853,United States,East
+CUS-0416,James Iyer,Consumer,Jackson,MS,19572,United States,South
+CUS-0417,Elizabeth Nair,Consumer,Atlanta,GA,17897,United States,East
+CUS-0418,Mary Taylor,Consumer,Atlanta,GA,27750,United States,East
+CUS-0419,Richard Harris,Home Office,Jackson,MS,59479,United States,South
+CUS-0420,Rahul Singh,Home Office,Nashville,TN,27431,United States,South
+CUS-0421,Jennifer Sharma,Consumer,Chicago,IL,26691,United States,Central
+CUS-0422,Divya Smith,Home Office,Los Angeles,CA,70686,United States,West
+CUS-0423,Richard Davis,Consumer,Little Rock,AR,55371,United States,South
+CUS-0424,Michael Iyer,Corporate,Seattle,WA,14222,United States,West
+CUS-0425,Divya Smith,Consumer,Little Rock,AR,18819,United States,South
+CUS-0426,Mary Harris,Corporate,Richmond,VA,16380,United States,East
+CUS-0427,Mary Jackson,Consumer,Phoenix,AZ,80747,United States,West
+CUS-0428,John Kumar,Home Office,Los Angeles,CA,40692,United States,West
+CUS-0429,Karen Verma,Corporate,St. Louis,MO,52030,United States,Central
+CUS-0430,John Singh,Corporate,Seattle,WA,64206,United States,West
+CUS-0431,Mary Sharma,Home Office,Detroit,MI,32955,United States,Central
+CUS-0432,Jessica Johnson,Home Office,Little Rock,AR,94320,United States,South
+CUS-0433,David Nair,Consumer,Little Rock,AR,29558,United States,South
+CUS-0434,Jennifer Verma,Corporate,Minneapolis,MN,41584,United States,Central
+CUS-0435,Ananya Jones,Corporate,Seattle,WA,17552,United States,West
+CUS-0436,Sarah Kumar,Consumer,New Orleans,LA,41831,United States,South
+CUS-0437,David Gupta,Consumer,Houston,TX,68954,United States,Central
+CUS-0438,Sarah Iyer,Corporate,Chicago,IL,16755,United States,Central
+CUS-0439,Rahul Reddy,Corporate,Minneapolis,MN,19539,United States,Central
+CUS-0440,Vikram Singh,Corporate,Denver,CO,72835,United States,West
+CUS-0441,Barbara Smith,Consumer,Seattle,WA,34906,United States,West
+CUS-0442,Divya Martin,Home Office,Charlotte,NC,89220,United States,East
+CUS-0443,Linda Sharma,Consumer,Portland,OR,47101,United States,West
+CUS-0444,Sarah Gupta,Consumer,New Orleans,LA,44283,United States,South
+CUS-0445,Jessica Harris,Consumer,St. Louis,MO,71537,United States,Central
+CUS-0446,Elizabeth Anderson,Consumer,Houston,TX,83731,United States,Central
+CUS-0447,John Smith,Consumer,Phoenix,AZ,86550,United States,West
+CUS-0448,John Miller,Consumer,Jackson,MS,59786,United States,South
+CUS-0449,Sarah Gupta,Home Office,Portland,OR,54245,United States,West
+CUS-0450,Vikram Gupta,Corporate,Minneapolis,MN,70401,United States,Central
+CUS-0451,Elizabeth Garcia,Consumer,Phoenix,AZ,81636,United States,West
+CUS-0452,Sarah Gupta,Home Office,Birmingham,AL,78674,United States,South
+CUS-0453,Robert Singh,Consumer,Miami,FL,10836,United States,East
+CUS-0454,Priya Davis,Consumer,Birmingham,AL,29795,United States,South
+CUS-0455,Thomas Harris,Consumer,Philadelphia,PA,90980,United States,East
+CUS-0456,Jessica Smith,Consumer,Louisville,KY,82305,United States,South
+CUS-0457,James Kumar,Corporate,Nashville,TN,80220,United States,South
+CUS-0458,Thomas Nair,Corporate,Chicago,IL,33496,United States,Central
+CUS-0459,Thomas Jones,Consumer,New York,NY,91235,United States,East
+CUS-0460,William Jackson,Consumer,Detroit,MI,63218,United States,Central
+CUS-0461,Linda Nair,Consumer,Little Rock,AR,99658,United States,South
+CUS-0462,Priya Verma,Consumer,Charlotte,NC,63120,United States,East
+CUS-0463,Sarah Martin,Consumer,New Orleans,LA,11238,United States,South
+CUS-0464,Jessica White,Corporate,Los Angeles,CA,53420,United States,West
+CUS-0465,Mary Davis,Consumer,Richmond,VA,84289,United States,East
+CUS-0466,Mary Williams,Corporate,Jackson,MS,46749,United States,South
+CUS-0467,David Smith,Home Office,Philadelphia,PA,86943,United States,East
+CUS-0468,Richard Williams,Consumer,Phoenix,AZ,83919,United States,West
+CUS-0469,Richard Singh,Home Office,Denver,CO,53480,United States,West
+CUS-0470,John Nair,Corporate,Louisville,KY,75639,United States,South
+CUS-0471,Patricia White,Consumer,Chicago,IL,19963,United States,Central
+CUS-0472,Divya Reddy,Home Office,St. Louis,MO,61996,United States,Central
+CUS-0473,Priya Wilson,Corporate,Chicago,IL,69054,United States,Central
+CUS-0474,Elizabeth Sharma,Home Office,Birmingham,AL,66603,United States,South
+CUS-0475,Charles Singh,Consumer,Phoenix,AZ,91083,United States,West
+CUS-0476,Ananya Williams,Consumer,Houston,TX,30214,United States,Central
+CUS-0477,Priya Jones,Corporate,Louisville,KY,51507,United States,South
+CUS-0478,Robert Smith,Home Office,Chicago,IL,68292,United States,Central
+CUS-0479,Patricia Jones,Consumer,Detroit,MI,66489,United States,Central
+CUS-0480,Sarah Kumar,Consumer,Little Rock,AR,13442,United States,South
+CUS-0481,Sarah Williams,Corporate,Columbus,OH,52523,United States,East
+CUS-0482,Barbara White,Consumer,Nashville,TN,21101,United States,South
+CUS-0483,Thomas Garcia,Corporate,Denver,CO,32216,United States,West
+CUS-0484,Barbara Wilson,Consumer,Seattle,WA,18292,United States,West
+CUS-0485,William White,Consumer,Portland,OR,20082,United States,West
+CUS-0486,Linda Iyer,Corporate,Detroit,MI,87831,United States,Central
+CUS-0487,Patricia Jones,Consumer,Portland,OR,61864,United States,West
+CUS-0488,Richard Anderson,Consumer,St. Louis,MO,66441,United States,Central
+CUS-0489,David Reddy,Home Office,Seattle,WA,36326,United States,West
+CUS-0490,Jennifer Jackson,Home Office,Jackson,MS,48200,United States,South
+CUS-0491,Linda Anderson,Consumer,Little Rock,AR,61502,United States,South
+CUS-0492,Charles Miller,Corporate,Chicago,IL,81516,United States,Central
+CUS-0493,Divya Sharma,Consumer,Phoenix,AZ,70505,United States,West
+CUS-0494,Barbara Nair,Consumer,Portland,OR,63627,United States,West
+CUS-0495,Priya Taylor,Consumer,Birmingham,AL,96332,United States,South
+CUS-0496,Susan Jackson,Consumer,Phoenix,AZ,88372,United States,West
+CUS-0497,Richard Sharma,Consumer,Little Rock,AR,64827,United States,South
+CUS-0498,Elizabeth Nair,Home Office,Miami,FL,80373,United States,East
+CUS-0499,Divya Davis,Corporate,New York,NY,56531,United States,East
+CUS-0500,Karen Johnson,Corporate,Phoenix,AZ,94545,United States,West
