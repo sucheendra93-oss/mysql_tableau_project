@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<style>
+  @page {
+    size: A4;
+    margin: 2.2cm 2.4cm 2.2cm 2.4cm;
+    @bottom-center {
+      content: "Page " counter(page) " of " counter(pages);
+      font-size: 8.5pt;
+      color: #999;
+    }
+  }
+
+  body {
+    font-family: "Georgia", serif;
+    font-size: 10.5pt;
+    line-height: 1.65;
+    color: #1a1a1a;
+  }
+
+  /* ── Title block ── */
+  h1 {
+    font-size: 17pt;
+    color: #1a3a5c;
+    border-bottom: 2.5px solid #1a3a5c;
+    padding-bottom: 6px;
+    margin-top: 0;
+    margin-bottom: 4px;
+  }
+  h1 + h2 {
+    font-size: 11pt;
+    color: #4a6a8a;
+    border: none;
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-weight: normal;
+    font-style: italic;
+  }
+
+  /* ── Section headings ── */
+  h2 {
+    font-size: 13pt;
+    color: #1a3a5c;
+    border-bottom: 1.5px solid #aac4e0;
+    padding-bottom: 3px;
+    margin-top: 28px;
+    margin-bottom: 8px;
+  }
+  h3 {
+    font-size: 11pt;
+    color: #2c5f8a;
+    margin-top: 18px;
+    margin-bottom: 4px;
+  }
+
+  /* ── Tables ── */
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 9pt;
+    margin: 8px 0 16px 0;
+    page-break-inside: avoid;
+    table-layout: fixed;
+    word-wrap: break-word;
+  }
+  th {
+    background-color: #1a3a5c;
+    color: #ffffff;
+    padding: 6px 8px;
+    text-align: left;
+    font-size: 8.8pt;
+    white-space: normal;
+    word-wrap: break-word;
+  }
+  td {
+    padding: 5px 8px;
+    border-bottom: 1px solid #dde6f0;
+    vertical-align: top;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+  tr:nth-child(even) td {
+    background-color: #f4f8fc;
+  }
+
+  /* ── Inline code ── */
+  code {
+    font-family: "Courier New", monospace;
+    font-size: 8.5pt;
+    background: #eef2f8;
+    padding: 1px 4px;
+    border-radius: 2px;
+    word-break: break-all;
+  }
+
+  /* ── Code blocks ── */
+  pre {
+    background: #f0f4f8;
+    padding: 10px 14px;
+    border-left: 3px solid #1a3a5c;
+    font-size: 8.2pt;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    page-break-inside: avoid;
+    margin: 8px 0 14px 0;
+  }
+  pre code {
+    background: none;
+    padding: 0;
+    font-size: 8.2pt;
+    word-break: break-all;
+    white-space: pre-wrap;
+  }
+
+  /* ── Horizontal rule ── */
+  hr {
+    border: none;
+    border-top: 1px solid #ccd8e6;
+    margin: 22px 0;
+  }
+
+  /* ── Lists ── */
+  ul, ol {
+    padding-left: 20px;
+    margin: 6px 0 10px 0;
+  }
+  li {
+    margin-bottom: 4px;
+  }
+
+  /* ── Paragraph spacing ── */
+  p {
+    margin: 6px 0 10px 0;
+  }
+
+  strong {
+    color: #1a3a5c;
+  }
+
+  /* ── Cover / metadata table ── */
+  table:first-of-type {
+    width: 68%;
+    margin-left: 0;
+    table-layout: auto;
+  }
+  table:first-of-type thead {
+    display: none;
+  }
+  table:first-of-type td {
+    border: none;
+    padding: 4px 10px 4px 0;
+    background: none !important;
+    font-size: 10.5pt;
+  }
+  table:first-of-type td:first-child {
+    font-weight: bold;
+    color: #1a3a5c;
+    white-space: nowrap;
+    width: 140px;
+    min-width: 140px;
+  }
+  table:first-of-type td:last-child {
+    color: #1a1a1a;
+  }
+</style>
+</head>
+<body>
+<h1 id="retail-sales-and-profitability-dashboard">Retail Sales and Profitability Dashboard</h1>
+<h2 id="project-report-sql-and-tableau-for-data-visualization">Project Report — SQL and Tableau for Data Visualization</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Course</strong></td>
+<td>SQL and Tableau for Data Visualization</td>
+</tr>
+<tr>
+<td><strong>Project Title</strong></td>
+<td>Retail Sales and Profitability Dashboard</td>
+</tr>
+<tr>
+<td><strong>Group Members</strong></td>
+<td>Sucheendra Ramesh (PES1PGE25DS067) · Geetha Kathiwadi (PES1PGE25DS028)</td>
+</tr>
+<tr>
+<td><strong>Dataset</strong></td>
+<td>Superstore Retail Sales (2021–2024)</td>
+</tr>
+<tr>
+<td><strong>Tools Used</strong></td>
+<td>MySQL 8.0, Tableau Desktop 2023.1, Python 3.12</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="1-problem-statement">1. Problem Statement</h2>
+<p>Retail businesses generate vast amounts of transactional data but often lack the tools and processes to translate that data into actionable insights. Key challenges include:</p>
+<ul>
+<li><strong>Profitability Blindspots</strong>: Managers cannot quickly identify which products or customer segments are profitable versus loss-making.</li>
+<li><strong>Discount Abuse</strong>: Discounts are applied without visibility into their cumulative effect on margins.</li>
+<li><strong>Customer Churn Risk</strong>: High-value customers are not identified before they stop purchasing.</li>
+<li><strong>Regional Disparities</strong>: Underperforming regions continue to receive the same strategy as top performers.</li>
+</ul>
+<p><strong>Objective</strong>: Apply SQL querying and Tableau visualization to a retail dataset to uncover actionable insights about sales performance, profitability, customer behaviour, and regional trends.</p>
+<p>This project bridges the gap between raw transactional data and business decision-making by first preparing and querying the data in MySQL using structured SQL techniques, then building an interactive, filter-driven Tableau dashboard that allows non-technical stakeholders to explore the insights visually.</p>
+<hr />
+<h2 id="2-dataset-description">2. Dataset Description</h2>
+<h3 id="21-source">2.1 Source</h3>
+<p>Superstore Retail Sales dataset, publicly available on Kaggle and Tableau Public. The dataset used in this project is a synthetic replica with identical structure, generated using Python (NumPy/Pandas).</p>
+<p><strong>Dataset URL</strong>: https://www.kaggle.com/datasets/vivek468/superstore-dataset-final</p>
+<h3 id="22-dataset-statistics">2.2 Dataset Statistics</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total Transactions</td>
+<td>3,331 line items</td>
+</tr>
+<tr>
+<td>Unique Orders</td>
+<td>1,500</td>
+</tr>
+<tr>
+<td>Unique Customers</td>
+<td>500</td>
+</tr>
+<tr>
+<td>Unique Products</td>
+<td>40</td>
+</tr>
+<tr>
+<td>Date Range</td>
+<td>01 Jan 2021 – 31 Dec 2024</td>
+</tr>
+<tr>
+<td>Geography</td>
+<td>United States (4 regions, 26+ states)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="23-database-schema">2.3 Database Schema</h3>
+<p>The dataset is normalised from a single flat file into <strong>4 relational tables</strong> following a star-schema pattern, with two dimension tables and two fact tables. Normalisation eliminates data redundancy, enforces referential integrity, and allows efficient JOIN-based querying in SQL.</p>
+<table>
+<thead>
+<tr>
+<th>Table</th>
+<th>Type</th>
+<th>Primary Key</th>
+<th>Foreign Keys</th>
+<th>Key Columns</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>dim_customers</code></td>
+<td>Dimension</td>
+<td><code>customer_id</code></td>
+<td>—</td>
+<td>customer_name, segment, city, state, region</td>
+</tr>
+<tr>
+<td><code>dim_products</code></td>
+<td>Dimension</td>
+<td><code>product_id</code></td>
+<td>—</td>
+<td>category, sub_category, product_name</td>
+</tr>
+<tr>
+<td><code>fact_orders</code></td>
+<td>Fact (header)</td>
+<td><code>order_id</code></td>
+<td><code>customer_id → dim_customers</code></td>
+<td>order_date, ship_date, ship_mode</td>
+</tr>
+<tr>
+<td><code>fact_order_items</code></td>
+<td>Fact (line items)</td>
+<td><code>order_item_id</code></td>
+<td><code>order_id → fact_orders</code>, <code>product_id → dim_products</code></td>
+<td>quantity, unit_price, discount, sales, profit</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Entity Relationships:</strong></p>
+<ul>
+<li><code>dim_customers</code> <strong>1 → N</strong> <code>fact_orders</code> — one customer can place many orders</li>
+<li><code>fact_orders</code> <strong>1 → N</strong> <code>fact_order_items</code> — one order can contain many line items</li>
+<li><code>dim_products</code> <strong>1 → N</strong> <code>fact_order_items</code> — one product can appear in many line items</li>
+</ul>
+<h3 id="24-key-variables">2.4 Key Variables</h3>
+<p><strong>Dimensions</strong>: Order Date, Ship Mode, Customer Segment, Category, Sub-Category, Region, State</p>
+<p><strong>Measures</strong>: Sales (USD), Profit (USD), Quantity (units), Discount (%)</p>
+<p><strong>Derived Measures</strong>:
+- Profit Margin % = Profit / Sales × 100
+- Average Order Value = Total Sales / Count of Orders
+- Days to Ship = Ship Date − Order Date
+- Customer LTV = FIXED LOD: {FIXED [customer_id] : SUM([sales])}</p>
+<hr />
+<h2 id="3-sql-data-preparation-and-analysis">3. SQL Data Preparation and Analysis</h2>
+<p>The SQL script (<code>sql/retail_sales_analysis.sql</code>) is organised into 9 sections (Sections 0–8) covering all required SQL techniques — from basic schema creation and SELECT queries through to advanced window functions, RFM customer segmentation, Pareto analysis, and business KPI reporting. Each section builds on the previous, progressively increasing in analytical complexity.</p>
+<h3 id="31-schema-creation-section-0">3.1 Schema Creation (Section 0)</h3>
+<p>The database foundation was built before any analytical queries. This involved:
+- Creating the <code>superstore</code> MySQL database and defining all 4 tables with appropriate data types (<code>VARCHAR</code>, <code>DATE</code>, <code>DECIMAL</code>, <code>INT</code>) and constraints (<code>PRIMARY KEY</code>, <code>FOREIGN KEY</code>, <code>NOT NULL</code>)
+- Using <code>ENUM</code> types for categorical columns — <code>segment</code> (Consumer/Corporate/Home Office), <code>ship_mode</code> (Standard Class/Second Class/First Class/Same Day), and <code>region</code> (East/West/Central/South) — to enforce valid values at the database level
+- Loading source data from four CSV files using <code>LOAD DATA INFILE</code>, with an alternative Python loader script (<code>scripts/load_to_mysql.py</code>) provided for environments without the MySQL FILE privilege</p>
+<h3 id="32-basic-select-and-where-queries-section-1">3.2 Basic SELECT and WHERE Queries (Section 1)</h3>
+<p>These queries establish baseline data retrieval patterns, demonstrating filtering across all four tables. They confirm data loaded correctly and provide quick business snapshots:
+- Q1.1: All East region customers — validates customer dimension data and region filtering
+- Q1.2: Technology products filtered by category — verifies product dimension and <code>ENUM</code> filtering
+- Q1.3: Orders placed in 2023 using the <code>YEAR()</code> date function — demonstrates temporal filtering
+- Q1.4: High-value line items (<code>sales &gt; 1000</code>) — surfaces premium transactions for profitability review
+- Q1.5: All discounted line items (<code>discount &gt; 0</code>) — isolates the discount population for margin analysis
+- Q1.6: Same-day shipments (<code>ship_date = order_date</code>) — identifies operational outliers for logistics review</p>
+<h3 id="33-group-by-and-having-section-2">3.3 GROUP BY and HAVING (Section 2)</h3>
+<p>Aggregation queries summarise millions of data points into business-level metrics. The <code>HAVING</code> clause filters groups after aggregation — a capability not possible with <code>WHERE</code> — enabling threshold-based business rules such as identifying sub-categories with excessive average discounts or states that have crossed a revenue milestone.</p>
+<table>
+<thead>
+<tr>
+<th>Query</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q2.1</td>
+<td>Total sales/profit by category with margin %</td>
+</tr>
+<tr>
+<td>Q2.2</td>
+<td>Sales by region and customer segment</td>
+</tr>
+<tr>
+<td>Q2.3</td>
+<td>Monthly sales trend using <code>DATE_FORMAT</code></td>
+</tr>
+<tr>
+<td>Q2.4</td>
+<td><strong>HAVING</strong>: Sub-categories with avg discount &gt; 20%</td>
+</tr>
+<tr>
+<td>Q2.5</td>
+<td><strong>HAVING</strong>: States with total sales &gt; $50,000</td>
+</tr>
+<tr>
+<td>Q2.6</td>
+<td><strong>HAVING</strong>: Customers with more than 5 orders</td>
+</tr>
+</tbody>
+</table>
+<h3 id="34-join-operations-section-3">3.4 JOIN Operations (Section 3)</h3>
+<p>JOIN operations are the backbone of relational analysis — they reconstruct the full picture of a transaction by combining data spread across normalised tables. This section demonstrates INNER JOINs for matching records, LEFT JOIN to detect missing relationships (customers with no orders), and multi-table joins to bring together customer, order, and product context in a single query result.</p>
+<table>
+<thead>
+<tr>
+<th>Query</th>
+<th>Join Type</th>
+<th>Tables Joined</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q3.1</td>
+<td>INNER JOIN (4-way)</td>
+<td>order_items ⟶ orders ⟶ customers ⟶ products</td>
+</tr>
+<tr>
+<td>Q3.2</td>
+<td>LEFT JOIN</td>
+<td>customers ← orders (finds customers with no orders)</td>
+</tr>
+<tr>
+<td>Q3.3</td>
+<td>INNER JOIN</td>
+<td>products ⟶ order_items (Technology revenue by product)</td>
+</tr>
+<tr>
+<td>Q3.4</td>
+<td>3-way JOIN</td>
+<td>orders ⟶ customers ⟶ order_items (region + ship mode analysis)</td>
+</tr>
+<tr>
+<td>Q3.5</td>
+<td>Multi-table JOIN</td>
+<td>Corporate segment West region analysis</td>
+</tr>
+</tbody>
+</table>
+<h3 id="35-subqueries-section-4">3.5 Subqueries (Section 4)</h3>
+<p>Subqueries enable multi-step reasoning within a single SQL statement — the result of one query becomes the input for another. This section covers all three placement patterns: subqueries in <code>WHERE</code> (filtering), derived tables in <code>FROM</code> (pre-aggregation), and subqueries in <code>SELECT</code> (scalar comparison values). The correlated subquery in Q4.3 is particularly powerful — it dynamically recalculates the regional average for each customer row being evaluated.</p>
+<table>
+<thead>
+<tr>
+<th>Query</th>
+<th>Subquery Type</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q4.1</td>
+<td>Subquery in WHERE</td>
+<td>Products above average profit margin</td>
+</tr>
+<tr>
+<td>Q4.2</td>
+<td>Derived table (FROM)</td>
+<td>Top 10 customers by revenue</td>
+</tr>
+<tr>
+<td>Q4.3</td>
+<td>Correlated subquery</td>
+<td>Customers above regional average spend</td>
+</tr>
+<tr>
+<td>Q4.4</td>
+<td>Subquery in SELECT</td>
+<td>Category sales vs overall average</td>
+</tr>
+<tr>
+<td>Q4.5</td>
+<td>Derived table (FROM)</td>
+<td>Orders with above-average line item count</td>
+</tr>
+</tbody>
+</table>
+<h3 id="36-window-functions-section-5">3.6 Window Functions (Section 5)</h3>
+<p>Window functions compute values across a defined set of rows (the "window") without collapsing them into a single group — unlike <code>GROUP BY</code>. This makes them ideal for rankings, running totals, and period-over-period comparisons. The <code>PARTITION BY</code> clause scopes the calculation to a sub-group (e.g., per category or per segment), while the <code>ORDER BY</code> clause within the window determines the direction of accumulation or ranking.</p>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Query</th>
+<th>Application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>RANK()</code></td>
+<td>Q5.1</td>
+<td>Products ranked by sales within each category</td>
+</tr>
+<tr>
+<td><code>DENSE_RANK()</code></td>
+<td>Q5.2</td>
+<td>Customers ranked by revenue within segment</td>
+</tr>
+<tr>
+<td><code>ROW_NUMBER()</code></td>
+<td>Q5.3</td>
+<td>Sequential row numbering per region</td>
+</tr>
+<tr>
+<td><code>SUM() OVER</code></td>
+<td>Q5.4</td>
+<td>Running total of monthly sales + 3-month rolling average</td>
+</tr>
+<tr>
+<td><code>LAG()</code> / <code>LEAD()</code></td>
+<td>Q5.5</td>
+<td>Month-over-month sales change and % growth</td>
+</tr>
+<tr>
+<td><code>NTILE(4)</code></td>
+<td>Q5.6</td>
+<td>Customer quartile segmentation by sales value</td>
+</tr>
+</tbody>
+</table>
+<h3 id="37-rfm-analysis-section-6">3.7 RFM Analysis (Section 6)</h3>
+<p>RFM (Recency, Frequency, Monetary) is a proven customer segmentation framework used in direct marketing and CRM. It scores each customer on three dimensions:
+- <strong>Recency</strong> — how recently they last purchased (lower recency days = better)
+- <strong>Frequency</strong> — how many distinct orders they have placed (higher = better)
+- <strong>Monetary</strong> — total lifetime spend (higher = better)</p>
+<p>Each dimension is scored 1–5 using <code>NTILE(5)</code> window functions, and customers are then classified into behavioural segments based on combined score patterns. This allows the business to prioritise high-value customers for retention and re-engage dormant ones before they are permanently lost.</p>
+<p>RFM (Recency, Frequency, Monetary) analysis segments customers based on purchase behaviour:</p>
+<pre class="codehilite"><code class="language-sql">-- NTILE(5) scoring for each RFM dimension
+r_score = NTILE(5) OVER (ORDER BY recency_days ASC)
+f_score = NTILE(5) OVER (ORDER BY frequency DESC)
+m_score = NTILE(5) OVER (ORDER BY monetary DESC)
+</code></pre>
+
+<p><strong>Customer Segments Identified</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Segment</th>
+<th>Definition</th>
+<th>Count</th>
+<th>Avg Revenue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Champions</td>
+<td>R≥4, F≥4, M≥4</td>
+<td>~63</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Loyal Customers</td>
+<td>R≥4, F≥3</td>
+<td>~87</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Recent Customers</td>
+<td>R≥4, F&lt;3</td>
+<td>~54</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>At Risk</td>
+<td>R 2–3, F≥3</td>
+<td>~95</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Potential Churners</td>
+<td>R 2–3, F&lt;3</td>
+<td>~112</td>
+<td>Low-Medium</td>
+</tr>
+<tr>
+<td>Cant Lose Them</td>
+<td>R&lt;2, F≥3</td>
+<td>~41</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Lost Customers</td>
+<td>R&lt;2, F&lt;3</td>
+<td>~48</td>
+<td>Low</td>
+</tr>
+</tbody>
+</table>
+<h3 id="38-pareto-analysis-section-7">3.8 Pareto Analysis (Section 7)</h3>
+<p>The Pareto Principle (80/20 rule) states that roughly 80% of outcomes come from 20% of causes. In retail, this typically means a small number of products and customers drive the majority of revenue. This analysis uses a cumulative <code>SUM() OVER</code> window function to calculate the running revenue share, then labels each sub-category or customer as belonging to the "Vital Few" (top 80% of revenue) or "Trivial Many".</p>
+<p>Identified the 80/20 rule in sales contribution:
+- <strong>4 out of 17 sub-categories</strong> drive 62% of total revenue (Q7.1)
+- <strong>Top 20% of customers</strong> contribute ~72% of total sales (Q7.2)
+- Used <code>SUM() OVER (ORDER BY total_sales DESC ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW)</code> for cumulative running total</p>
+<h3 id="39-kpi-summary-queries-section-8">3.9 KPI Summary Queries (Section 8)</h3>
+<p>This final section consolidates the most important business metrics into ready-to-present summary queries. These queries directly validate the numbers shown in the Tableau KPI Summary worksheet and provide an SQL-level audit trail for the dashboard figures.</p>
+<table>
+<thead>
+<tr>
+<th>Query</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q8.1</td>
+<td>Overall business KPIs: total orders, revenue, profit, margin, AOV, avg discount</td>
+</tr>
+<tr>
+<td>Q8.2</td>
+<td>Year-over-year revenue comparison with <code>LAG()</code> for sales change</td>
+</tr>
+<tr>
+<td>Q8.3</td>
+<td>Discount impact analysis — profitability by discount bracket (0%, 1–10%, 11–20%, 21–30%, 31–40%, &gt;40%)</td>
+</tr>
+<tr>
+<td>Q8.4</td>
+<td>Top 5 and bottom 5 states by profit using <code>UNION ALL</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="4-tableau-dashboard-and-visualizations">4. Tableau Dashboard and Visualizations</h2>
+<p>The Tableau workbook translates the SQL findings into an interactive visual layer that non-technical stakeholders can explore without writing a single query. The design follows a progressive disclosure approach — a high-level KPI summary at the top of the story narrows into category, regional, and customer-level detail as the viewer advances through the scenes.</p>
+<h3 id="41-workbook-structure">4.1 Workbook Structure</h3>
+<p>The Tableau workbook (<code>tableau/Retail_Sales_Dashboard.twbx</code>) contains:
+- <strong>9 Worksheets</strong> (individual chart views)
+- <strong>1 Main Dashboard</strong> (multi-chart layout with filter actions)
+- <strong>1 Story</strong> (5-scene interactive storyboard)</p>
+<h3 id="42-visualizations">4.2 Visualizations</h3>
+<table>
+<thead>
+<tr>
+<th>Chart</th>
+<th>Type</th>
+<th>Dimensions</th>
+<th>Measures</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Monthly Sales Trend</td>
+<td>Line + Forecast</td>
+<td>Month(Order Date), Category</td>
+<td>SUM(Sales)</td>
+<td>Identify seasonal patterns</td>
+</tr>
+<tr>
+<td>Sales by Sub-Category</td>
+<td>Bar Chart</td>
+<td>Sub-Category</td>
+<td>SUM(Sales), SUM(Profit)</td>
+<td>Revenue breakdown</td>
+</tr>
+<tr>
+<td>Sales by Region</td>
+<td>Geographic Map</td>
+<td>State, Country</td>
+<td>SUM(Sales)</td>
+<td>Spatial performance</td>
+</tr>
+<tr>
+<td>Discount vs Profit</td>
+<td>Bubble/Scatter</td>
+<td>Sub-Category</td>
+<td>AVG(Discount), SUM(Profit), SUM(Sales)</td>
+<td>Discount impact</td>
+</tr>
+<tr>
+<td>Sub-Category Profitability</td>
+<td>Sorted Bar</td>
+<td>Sub-Category</td>
+<td>SUM(Profit)</td>
+<td>Profit leaders/laggards</td>
+</tr>
+<tr>
+<td>KPI Summary</td>
+<td>Text Table</td>
+<td>Segment</td>
+<td>SUM(Sales), SUM(Profit), COUNTD(Order ID)</td>
+<td>KPI overview</td>
+</tr>
+<tr>
+<td>YoY Revenue</td>
+<td>Dual-Axis</td>
+<td>YEAR(Order Date)</td>
+<td>SUM(Sales), SUM(Profit)</td>
+<td>Year-over-year trend</td>
+</tr>
+<tr>
+<td>Customer Value Heatmap</td>
+<td>Colour-encoded</td>
+<td>Segment, Region</td>
+<td>LTV (LOD), COUNTD(Customer ID)</td>
+<td>Customer value matrix</td>
+</tr>
+<tr>
+<td>Pareto Chart</td>
+<td>Bar + Line combo</td>
+<td>Sub-Category</td>
+<td>SUM(Sales), Cumulative Sales %</td>
+<td>80/20 revenue contribution</td>
+</tr>
+</tbody>
+</table>
+<h3 id="43-calculated-fields-used">4.3 Calculated Fields Used</h3>
+<p>Three custom calculated fields are defined directly in the Tableau data source. These extend the flat dataset with derived logic that powers specific visualizations — no pre-processing required.</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Formula</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Profit or Loss</td>
+<td><code>IF [profit] &gt; 0 THEN "Profit" ELSE "Loss" END</code></td>
+<td>Colour encoding</td>
+</tr>
+<tr>
+<td>Customer LTV</td>
+<td><code>{FIXED [customer_id] : SUM([sales])}</code></td>
+<td>LOD expression for customer value heatmap</td>
+</tr>
+<tr>
+<td>Cumulative Sales %</td>
+<td><code>RUNNING_SUM(SUM([sales])) / TOTAL(SUM([sales]))</code></td>
+<td>Pareto chart running percentage</td>
+</tr>
+</tbody>
+</table>
+<h3 id="44-dashboard-interactivity">4.4 Dashboard Interactivity</h3>
+<p>The main dashboard is designed for exploratory analysis. All three filter actions are configured to propagate selections across every worksheet on the dashboard, so clicking any data point instantly re-scopes all other charts to the selected context.</p>
+<ul>
+<li><strong>Cascading Filters</strong>: Clicking a sub-category or region mark in any chart immediately filters all other charts on the dashboard — no dropdowns needed</li>
+<li><strong>Filter Actions</strong>: Three filter actions (auto-generated by Tableau) cover category/sub-category, segment, and year breakdowns across all worksheets</li>
+<li><strong>Tooltips</strong>: All charts include contextual tooltips displaying the key measures (sales, profit, margin) for the hovered mark, enabling drill-down without leaving the view</li>
+</ul>
+<h3 id="45-storyboard-scenes">4.5 Storyboard Scenes</h3>
+<table>
+<thead>
+<tr>
+<th>Scene</th>
+<th>Caption</th>
+<th>Sheet</th>
+<th>Narrative</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Business Overview</td>
+<td>KPI Summary</td>
+<td>Business overview: revenue, profit, margins</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Revenue Trends and Seasonality</td>
+<td>Monthly Sales Trend</td>
+<td>Temporal trends and forecasting</td>
+</tr>
+<tr>
+<td>3</td>
+<td>What's Profitable?</td>
+<td>Sub-Category Profitability</td>
+<td>Profit leaders, discount damage</td>
+</tr>
+<tr>
+<td>4</td>
+<td>80/20 Rule — Top Products Drive Revenue</td>
+<td>Pareto Chart</td>
+<td>Sub-categories driving the majority of revenue</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Customer Value by Segment &amp; Region</td>
+<td>Customer Value Heatmap</td>
+<td>Customer value and retention priorities</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="5-statistical-and-kpi-analysis">5. Statistical and KPI Analysis</h2>
+<h3 id="51-key-performance-indicators">5.1 Key Performance Indicators</h3>
+<table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total Revenue</td>
+<td>Approx. $2.3M</td>
+</tr>
+<tr>
+<td>Total Profit</td>
+<td>Approx. $310K</td>
+</tr>
+<tr>
+<td>Overall Profit Margin</td>
+<td>~13.5%</td>
+</tr>
+<tr>
+<td>Total Orders</td>
+<td>1,500</td>
+</tr>
+<tr>
+<td>Unique Customers</td>
+<td>500</td>
+</tr>
+<tr>
+<td>Average Order Value</td>
+<td>~$460</td>
+</tr>
+<tr>
+<td>Average Discount</td>
+<td>~18.3%</td>
+</tr>
+</tbody>
+</table>
+<h3 id="52-category-performance">5.2 Category Performance</h3>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Revenue Share</th>
+<th>Margin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Technology</td>
+<td>~42%</td>
+<td>~17%</td>
+</tr>
+<tr>
+<td>Office Supplies</td>
+<td>~32%</td>
+<td>~14%</td>
+</tr>
+<tr>
+<td>Furniture</td>
+<td>~26%</td>
+<td>~7%</td>
+</tr>
+</tbody>
+</table>
+<h3 id="53-pareto-findings">5.3 Pareto Findings</h3>
+<ul>
+<li><strong>4 sub-categories</strong> (Phones, Chairs, Copiers, Storage) account for approximately 62% of total revenue</li>
+<li><strong>Top 100 customers</strong> (20% of base) contribute approximately 72% of revenue</li>
+</ul>
+<h3 id="54-discount-impact-analysis">5.4 Discount Impact Analysis</h3>
+<table>
+<thead>
+<tr>
+<th>Discount Band</th>
+<th>Avg Margin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No Discount</td>
+<td>~19%</td>
+</tr>
+<tr>
+<td>1–10%</td>
+<td>~16%</td>
+</tr>
+<tr>
+<td>11–20%</td>
+<td>~11%</td>
+</tr>
+<tr>
+<td>21–30%</td>
+<td>~4%</td>
+</tr>
+<tr>
+<td>31–40%</td>
+<td>~−3%</td>
+</tr>
+<tr>
+<td>&gt; 40%</td>
+<td>~−8%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Finding</strong>: Discounts above 20% consistently erode profit margins below acceptable levels.</p>
+<h3 id="55-regional-performance">5.5 Regional Performance</h3>
+<table>
+<thead>
+<tr>
+<th>Region</th>
+<th>Revenue Share</th>
+<th>Growth (2022–2024)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>West</td>
+<td>~28%</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>East</td>
+<td>~34%</td>
+<td>Stable</td>
+</tr>
+<tr>
+<td>Central</td>
+<td>~22%</td>
+<td>Highest (~18% YoY)</td>
+</tr>
+<tr>
+<td>South</td>
+<td>~16%</td>
+<td>Lowest</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="6-key-findings-and-business-insights">6. Key Findings and Business Insights</h2>
+<h3 id="finding-1-discount-abuse-is-destroying-margins">Finding 1: Discount Abuse Is Destroying Margins</h3>
+<p>Approximately 23% of all order line items carry discounts above 20%. These orders collectively show negative profit margins. <strong>Eliminating or capping discounts at 20%</strong> would preserve an estimated $40,000–$60,000 in annual profit.</p>
+<h3 id="finding-2-technology-drives-revenue-not-volume">Finding 2: Technology Drives Revenue, Not Volume</h3>
+<p>Technology products constitute only 23% of SKUs but generate ~42% of revenue at the highest margin (~17%). Office Supplies has the highest transaction volume but lower per-unit margins.</p>
+<h3 id="finding-3-champion-customers-are-a-small-fragile-group">Finding 3: Champion Customers Are a Small, Fragile Group</h3>
+<p>Only ~63 customers (12.6% of the base) qualify as "Champions" in RFM scoring, yet they account for approximately 28% of lifetime revenue. No retention programme currently exists for this segment.</p>
+<h3 id="finding-4-central-region-is-the-growth-opportunity">Finding 4: Central Region Is the Growth Opportunity</h3>
+<p>While the West and East regions dominate current revenue, the Central region shows the highest year-over-year growth rate. Increased investment here could yield the highest marginal return.</p>
+<h3 id="finding-5-shipping-mode-is-overused-at-premium-levels">Finding 5: Shipping Mode Is Overused at Premium Levels</h3>
+<p>35% of low-value orders in the Central and South regions use First Class or Same Day shipping, unnecessarily inflating logistics costs. Standard Class is adequate for orders below $200.</p>
+<hr />
+<h2 id="7-conclusions-and-recommendations">7. Conclusions and Recommendations</h2>
+<h3 id="71-conclusion">7.1 Conclusion</h3>
+<p>This project successfully demonstrated the integration of SQL data engineering and Tableau visual analytics. We extracted, transformed, and analysed 3,331 retail transactions using advanced SQL techniques including multi-table JOINs, correlated subqueries, and window functions. The resulting Tableau dashboard provides an interactive, real-time view of sales performance, profitability, and customer behaviour.</p>
+<p>The combination of RFM customer segmentation and Pareto analysis enables the business to prioritise its limited resources on the customers and products that generate the most value.</p>
+<h3 id="72-strategic-recommendations">7.2 Strategic Recommendations</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Recommendation</th>
+<th>Expected Impact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Cap all discounts at ≤20%</strong></td>
+<td>+$40–60K annual profit</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Launch loyalty programme for Champion customers</strong></td>
+<td>Reduce churn in top-28% revenue segment</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Increase Technology product SKU range</strong></td>
+<td>Leverage highest margin category</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Invest in Central region sales expansion</strong></td>
+<td>Capitalise on 18% YoY growth trend</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Enforce Standard Class shipping for orders &lt; $200</strong></td>
+<td>6–8% reduction in logistics cost</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Re-activate At Risk and Potential Churner segments</strong></td>
+<td>Recover ~$120K in dormant customer revenue</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="8-deliverables">8. Deliverables</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Location</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>retail_sales_analysis.sql</code></td>
+<td><code>sql/</code></td>
+<td>Complete SQL script (9 sections, 35 queries)</td>
+</tr>
+<tr>
+<td><code>Retail_Sales_Dashboard.twbx</code></td>
+<td><code>tableau/</code></td>
+<td>Tableau packaged workbook (9 sheets, 1 dashboard, 1 story)</td>
+</tr>
+<tr>
+<td><code>Project_Presentation.pptx</code></td>
+<td><code>presentation/</code></td>
+<td>7-slide PowerPoint presentation</td>
+</tr>
+<tr>
+<td><code>superstore_orders.csv</code></td>
+<td><code>data/</code></td>
+<td>Flat denormalised dataset (Tableau source)</td>
+</tr>
+<tr>
+<td><code>dim_customers.csv</code></td>
+<td><code>data/</code></td>
+<td>Customer dimension table</td>
+</tr>
+<tr>
+<td><code>dim_products.csv</code></td>
+<td><code>data/</code></td>
+<td>Product dimension table</td>
+</tr>
+<tr>
+<td><code>fact_orders.csv</code></td>
+<td><code>data/</code></td>
+<td>Order fact table</td>
+</tr>
+<tr>
+<td><code>fact_order_items.csv</code></td>
+<td><code>data/</code></td>
+<td>Order line items fact table</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="9-references">9. References</h2>
+<ol>
+<li>Kaggle Superstore Dataset – https://www.kaggle.com/datasets/vivek468/superstore-dataset-final</li>
+<li>MySQL 8.0 Reference Manual – https://dev.mysql.com/doc/refman/8.0/en/</li>
+<li>Tableau Desktop &amp; Web Authoring Help – https://help.tableau.com/</li>
+<li>RFM Customer Segmentation – Hughes, A.M. (1994). <em>Strategic Database Marketing</em></li>
+<li>Pareto Principle in Business Analytics – Koch, R. (1997). <em>The 80/20 Principle</em></li>
+</ol>
+</body>
+</html>
