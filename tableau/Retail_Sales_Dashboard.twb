@@ -294,6 +294,9 @@
       <column caption='Customer LTV' datatype='real' name='[Calc_LTV]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='{FIXED [customer_id] : SUM([sales])}' />
       </column>
+      <column caption='Cumulative Sales %' datatype='real' name='[Calc_CumPct]' role='measure' type='quantitative' default-format='0.0%'>
+        <calculation class='tableau' formula='RUNNING_SUM(SUM([sales])) / TOTAL(SUM([sales]))' />
+      </column>
     </datasource>
   </datasources>
   <worksheets>
@@ -546,9 +549,11 @@
             <column datatype='string' name='[sub_category]' role='dimension' type='nominal' />
             <column datatype='string' name='[category]' role='dimension' type='nominal' />
             <column datatype='real' name='[sales]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Calc_CumPct]' role='measure' type='quantitative' />
             <column-instance column='[sub_category]' derivation='None' name='[none:sub_category:nk]' pivot='key' type='nominal' />
             <column-instance column='[category]' derivation='None' name='[none:category:nk]' pivot='key' type='nominal' />
             <column-instance column='[sales]' derivation='Sum' name='[sum:sales:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_CumPct]' derivation='Sum' name='[sum:Calc_CumPct:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <aggregation value='true' />
         </view>
